@@ -1,0 +1,45 @@
+{
+  "name": "token-cross-platform",
+  "version": "1.0.0",
+  "description": "Token 跨境交易平台 - Connect domestic token issuers with international investors",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest tests/",
+    "test:unit": "jest tests/unit/",
+    "test:integration": "jest tests/integration/",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "keywords": ["token", "crypto", "exchange", "trading", "cross-border"],
+  "author": "TokenCross Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "crypto": "^1.0.1",
+    "axios": "^1.6.0",
+    "redis": "^4.6.0",
+    "pg": "^8.11.0",
+    "kafkajs": "^2.2.4",
+    "winston": "^3.11.0",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "rate-limiter-flexible": "^5.0.0",
+    "speakeasy": "^2.0.0",
+    "qrcode": "^1.5.3",
+    "dotenv": "^16.3.1",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1",
+    "eslint": "^8.54.0",
+    "supertest": "^6.3.3"
+  }
+}
